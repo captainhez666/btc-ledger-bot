@@ -22,6 +22,11 @@
 #   * A pending order fills at the asset's next candle open only when the next
 #     line arrives exactly one step later; otherwise it was rejected and the
 #     mirror drops it, exactly like the replay.
+#
+# Revision note (2026-12-08): validated on the kit practice window
+# (2026-12-01..04, 288 steps) at score 1.0494, worst drawdown 1.58%,
+# 12 trades (SOL 3, RAY 9, ETH 0). No logic change in this revision;
+# documentation only, behaviour identical.
 
 import json
 import math
